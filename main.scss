@@ -1,0 +1,23 @@
+@use "vendor/vendor" as  *;
+@use "abstracts/abstracts" as *;
+//@use "abstracts/variables";
+@use "sass:math";
+@use "base/base" as *;
+@use "components/components" as *;
+@use "layout/layout" as *;
+@use "pages/pages" as *;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+.wrapper {
+  overflow: hidden;
+}
+
